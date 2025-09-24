@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Chat Widget</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Chat Widget</h1>
+    <div id="chat-launcher"></div> <!-- Chat launcher will be injected here -->
+    <div id="chat-panel" aria-hidden="true">
+        <div id="chat-header"> <!-- Chat header -->
+            <span id="chat-title">Chat with us!</span>
+            <button id="chat-close" aria-label="Close chat panel">&times;</button>
+        </div>
+        <div id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div> <!-- Chat messages will appear here -->
+        <form id="chat-input-form"> <!-- Input field and send button -->
+            <input type="text" id="chat-input" placeholder="Type your message..." aria-label="Type your message" required />
+            <button type="submit" id="chat-send">Send</button>
+        </form>
+    </div>
+    <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+#chat-launcher {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    background-color: #007bff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden; /* ensure children can't grow the launcher */
+}
+
+.chat-label {
+    font-weight: 600;
+    pointer-events: none; /* allow clicks to pass through to launcher if needed */
+}
+
+#chat-panel {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    height: 400px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    visibility: hidden;
+    opacity: 0;
+}
+
+#chat-panel.open {
+    visibility: visible;
+    opacity: 1;
+}
